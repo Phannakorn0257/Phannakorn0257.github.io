@@ -1,4 +1,4 @@
-![Privacy — ความเป็นส่วนตัว](images/privacy-banner.png)
+![Privacy — ความเป็นส่วนตัว](images/privacy-banner.jpg)
 
 # 🔒 Privacy (ความเป็นส่วนตัว)
 
