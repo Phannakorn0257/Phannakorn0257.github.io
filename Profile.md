@@ -10,4 +10,4 @@
 ---
 
 ## รูปของฉัน
-![พณณกรณย์](images/Profile.jpg)
+![พณณกรณย์](images/profile.jpg)
