@@ -1,4 +1,4 @@
-[🏠 หน้าแรก](./) | [👩‍💻 Profile](Profile) | [🔒 Privacy](Privacy)
+[🏠 หน้าแรก](./) | [👩‍💻 Profile](Profile)
 
 ---
 
