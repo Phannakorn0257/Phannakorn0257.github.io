@@ -11,3 +11,8 @@
 *อธิบายคำนิยามและตัวอย่างการใช้งานของ Keyword ด้านความปลอดภัยที่เลือกจาก CompTIA จำนวน 1 คำ*
 
 ลิงก์ส่งงาน: [Privacy](https://phannakorn0257.github.io/Privacy)
+
+### 3. X'Mas & NY 2027 Card
+*การ์ดอวยพรที่ซ่อนข้อมูลส่วนตัวด้วย Steganography*
+
+ลิงก์ส่งงาน: [Steg](https://phannakorn0257.github.io/Steg)
