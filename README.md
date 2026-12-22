@@ -1,7 +1,5 @@
 # Phannakorn0257.github.io
 
-## ส่งงาน
-
 ### 1. GitHub Page
 *หน้าโปรไฟล์ของตัวเอง ( Markdown / GitHub Pages )*
 
