@@ -36,7 +36,7 @@
 
 หลังล็อกอินเข้า pfSense ให้ไปที่เมนู **VPN > OpenVPN** แล้วเลือกแท็บ **Wizards** หน้าแรกจะถามว่าจะตรวจสอบผู้ใช้จากที่ใด ในแล็บนี้เลือก **Local User Access** หมายถึงใช้บัญชีผู้ใช้ที่เก็บอยู่ใน pfSense เอง
 
-![เลือก Local User Access ใน Wizard](images/vpn/01-wizard-local-user.png)
+![เลือก Local User Access ใน Wizard](images/VPN/01-wizard-local-user.png)
 
 1. เลือก Type of Server เป็น **Local User Access**
 2. กด **Next**
@@ -45,7 +45,7 @@
 
 CA คือผู้ออกใบรับรองดิจิทัล ใช้ยืนยันว่าใบรับรองของ server เชื่อถือได้ จึงต้องสร้างก่อนส่วนอื่น
 
-![ข้อมูลของ CA](images/vpn/02-ca.png)
+![ข้อมูลของ CA](images/VPN/02-ca.png)
 
 1. ตั้งชื่อ CA ว่า **CorpNet-CA**
 2. กรอกข้อมูลองค์กร ได้แก่ ประเทศ **GB** รัฐหรือจังหวัด **Cambridgeshire** เมือง **Woodwalton** และองค์กร **CorpNet**
@@ -55,7 +55,7 @@ CA คือผู้ออกใบรับรองดิจิทัล ใ�
 
 ขั้นต่อมาคือสร้างใบรับรองให้ VPN server เมื่อมีผู้ใช้เชื่อมต่อเข้ามา server จะแสดงใบรับรองนี้เพื่อยืนยันว่าเป็นเครื่องของบริษัทจริง
 
-![ข้อมูลใบรับรองของ server](images/vpn/03-server-cert.png)
+![ข้อมูลใบรับรองของ server](images/VPN/03-server-cert.png)
 
 1. ตั้งชื่อใบรับรองว่า **CorpNet**
 2. ตรวจว่าข้อมูลองค์กรตรงกับที่กรอกไว้ใน CA
@@ -77,7 +77,7 @@ CA คือผู้ออกใบรับรองดิจิทัล ใ�
 
 **ข้อมูลทั่วไปของ server**
 
-![ชื่อ Protocol และ Interface ของ server](images/vpn/04a-server-general.png)
+![ชื่อ Protocol และ Interface ของ server](images/VPN/04a-server-general.png)
 
 1. ตั้งชื่อ server ว่า **CorpNet-VPN**
 2. เลือก Protocol เป็น **UDP on IPv4 only**
@@ -85,7 +85,7 @@ CA คือผู้ออกใบรับรองดิจิทัล ใ�
 
 **เครือข่ายของ VPN**
 
-![Tunnel Network และ Local Network](images/vpn/04b-server-tunnel.png)
+![Tunnel Network และ Local Network](images/VPN/04b-server-tunnel.png)
 
 1. กรอก Tunnel Network ซึ่งเป็นช่วง IP ที่จะแจกให้ผู้ใช้ VPN
 2. กรอก Local Network ซึ่งเป็นเครือข่ายบริษัทที่ให้เข้าถึง
@@ -93,7 +93,7 @@ CA คือผู้ออกใบรับรองดิจิทัล ใ�
 
 **DNS สำหรับผู้ใช้ VPN**
 
-![DNS Server](images/vpn/04c-server-dns.png)
+![DNS Server](images/VPN/04c-server-dns.png)
 
 1. กรอก DNS Server 1 เป็น **198.28.56.1**
 
@@ -101,7 +101,7 @@ CA คือผู้ออกใบรับรองดิจิทัล ใ�
 
 ไฟร์วอลล์จะไม่ปล่อยให้การเชื่อมต่อจากภายนอกผ่านเข้ามาเอง จึงต้องเพิ่มกฎ 2 ข้อ
 
-![เลือกกฎทั้งสองข้อ](images/vpn/05-firewall-rules.png)
+![เลือกกฎทั้งสองข้อ](images/VPN/05-firewall-rules.png)
 
 1. ติ๊ก **Firewall Rule** เพื่อให้ผู้ใช้จากอินเทอร์เน็ตติดต่อมาที่ VPN server ได้
 2. ติ๊ก **OpenVPN rule** เพื่อให้ข้อมูลของผู้ที่เชื่อมต่อแล้ววิ่งผ่านอุโมงค์ VPN ได้
@@ -111,7 +111,7 @@ CA คือผู้ออกใบรับรองดิจิทัล ใ�
 
 เมื่อ Wizard เสร็จสิ้น ให้กลับไปแก้ไข server ที่เพิ่งสร้าง เพื่อเปลี่ยนให้ผู้ใช้ยืนยันตัวตนด้วยชื่อและรหัสผ่าน โดยไม่ต้องติดตั้งใบรับรองของแต่ละคน
 
-![Server mode แบบ User Auth](images/vpn/06-user-auth.png)
+![Server mode แบบ User Auth](images/VPN/06-user-auth.png)
 
 1. เปลี่ยน Server mode เป็น **Remote Access (User Auth)** แล้วเลื่อนลงไปกด **Save**
 
@@ -121,14 +121,14 @@ CA คือผู้ออกใบรับรองดิจิทัล ใ�
 
 ขั้นสุดท้ายคือสร้างบัญชีที่เมนู **System > User Manager** จำนวน 2 บัญชี ทั้งสองเป็นผู้ใช้ทั่วไป ไม่มีสิทธิ์ผู้ดูแลระบบของ pfSense
 
-![รายชื่อผู้ใช้ VPN](images/vpn/07-users.png)
+![รายชื่อผู้ใช้ VPN](images/VPN/07-users.png)
 
 1. บัญชี **blindley** ของ Brian Lindley
 2. บัญชี **jphillips** ของ Jacob Phillips
 
 ### ✅ ผลลัพธ์ของส่วนที่ 1
 
-![ผลการทำแล็บ 5.3.5](images/vpn/lab-535-result.png)
+![ผลการทำแล็บ 5.3.5](images/VPN/lab-535-result.png)
 
 1. ตั้งค่าครบทุกข้อตามที่แล็บกำหนด
 2. Server mode เป็น User Auth ถูกต้อง
@@ -145,7 +145,7 @@ CA คือผู้ออกใบรับรองดิจิทัล ใ�
 
 เปิดแอป **Settings** บน iPad ก่อนเริ่มสถานะ VPN จะเป็น **Not Connected** เพราะยังไม่มีการเชื่อมต่อใดถูกตั้งไว้
 
-![หน้า VPN บน iPad](images/vpn/08-ipad-vpn.png)
+![หน้า VPN บน iPad](images/VPN/08-ipad-vpn.png)
 
 1. เลือก **General** ที่เมนูด้านซ้าย แล้วเลือก **VPN** ที่ด้านขวา
 2. เลือก **Add VPN Configuration**
@@ -154,7 +154,7 @@ CA คือผู้ออกใบรับรองดิจิทัล ใ�
 
 iPad ในแล็บมีให้เลือก 3 ชนิด คือ L2TP, PPTP และ IPSec โดยต้องเลือกให้ตรงกับที่ server ใช้ ไม่อย่างนั้นจะเชื่อมต่อกันไม่ได้
 
-![เลือกชนิด IPSec](images/vpn/09-ipad-ipsec.png)
+![เลือกชนิด IPSec](images/VPN/09-ipad-ipsec.png)
 
 1. เลือก **IPSec** ซึ่งเป็นมาตรฐานสำหรับเข้ารหัสข้อมูลที่ส่งผ่านเครือข่าย
 
@@ -167,7 +167,7 @@ iPad ในแล็บมีให้เลือก 3 ชนิด คือ L
 | Account | mbrown | ชื่อผู้ใช้ |
 | Secret | กำหนดโดยผู้ดูแลระบบ | รหัสลับที่ใช้ร่วมกันระหว่างอุปกรณ์กับ server |
 
-![ข้อมูล VPN ที่กรอกครบ](images/vpn/10-ipad-config.png)
+![ข้อมูล VPN ที่กรอกครบ](images/VPN/10-ipad-config.png)
 
 1. กรอก Description, Server และ Account
 2. กรอก Secret
@@ -184,14 +184,14 @@ iPad ในแล็บมีให้เลือก 3 ชนิด คือ L
 
 เปิดสวิตช์ VPN ใส่รหัสผ่านของผู้ใช้ แล้วกด **OK** หากข้อมูลถูกต้อง iPad จะเข้าสู่เครือข่ายบริษัทผ่าน VPN
 
-![สถานะ Connected](images/vpn/11-ipad-connected.png)
+![สถานะ Connected](images/VPN/11-ipad-connected.png)
 
 1. สวิตช์เป็นสีเขียว และสถานะเปลี่ยนเป็น **Connected**
 2. การเชื่อมต่อที่ใช้อยู่คือ **CorpNetVPN**
 
 ### ✅ ผลลัพธ์ของส่วนที่ 2
 
-![ผลการทำแล็บ 5.3.6](images/vpn/lab-536-result.png)
+![ผลการทำแล็บ 5.3.6](images/VPN/lab-536-result.png)
 
 1. ตั้งค่าครบทุกข้อตามที่แล็บกำหนด
 2. เปิด VPN และเชื่อมต่อได้สำเร็จ
