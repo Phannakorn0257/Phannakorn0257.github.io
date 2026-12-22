@@ -30,10 +30,10 @@
 
 สมาชิกกลุ่ม:
 
-- [Phannakorn Daranoi](https://phannakorn0257.github.io/Profile)
-- [Pakawat Chavapattanagul](https://rapbeerpakawat-max.github.io/Profile)
-- [Auparima Itthianuntakasem](https://midrakfanpleng.github.io/Profile)
-- [Nichakorn Chaichalong](https://nichakornlee.github.io/Profile)
+- [Phannakorn Daranoi](https://phannakorn0257.github.io)
+- [Pakawat Chavapattanagul](https://rapbeerpakawat-max.github.io)
+- [Auparima Itthianuntakasem](https://midrakfanpleng.github.io)
+- [Nichakorn Chaichalong](https://nichakornlee.github.io)
 
 ### 1. Remote Access VPN
 *บทความจากแล็บ CompTIA Security+ 5.3.5 และ 5.3.6 การตั้งค่า VPN บน pfSense และการเชื่อมต่อจาก iPad*
