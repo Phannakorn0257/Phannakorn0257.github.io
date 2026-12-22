@@ -28,14 +28,23 @@
 
 ## 👥 งานกลุ่ม
 
-### 1. Remote Access VPN
-*บทความจากแล็บ CompTIA Security+ 5.3.5 และ 5.3.6 การตั้งค่า VPN บน pfSense และการเชื่อมต่อจาก iPad*
-
-ลิงก์: [VPN](https://phannakorn0257.github.io/VPN)
-
 สมาชิกกลุ่ม:
 
 - [Phannakorn Daranoi](https://phannakorn0257.github.io/Profile)
 - [Pakawat Chavapattanagul](https://rapbeerpakawat-max.github.io/Profile)
 - [Auparima Itthianuntakasem](https://midrakfanpleng.github.io/Profile)
 - [Nichakorn Chaichalong](https://nichakornlee.github.io/Profile)
+
+### 1. Remote Access VPN
+*บทความจากแล็บ CompTIA Security+ 5.3.5 และ 5.3.6 การตั้งค่า VPN บน pfSense และการเชื่อมต่อจาก iPad*
+
+ลิงก์: [VPN](https://phannakorn0257.github.io/VPN)
+
+### 2. Security Controls
+
+ลิงก์: [CCTV](https://midrakfanpleng.github.io/CCTV) , [Anticvirus]( https://midrakfanpleng.github.io/Anticvirus)
+
+
+### 3. Let's Collab
+
+ลิงก์: [Let's Collab](https://Nichakornlee.github.io/Lets-Collab)
