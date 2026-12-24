@@ -42,7 +42,7 @@
 
 ### 2. Security Controls
 
-ลิงก์: [CCTV](https://midrakfanpleng.github.io/CCTV) , [Anticvirus]( https://midrakfanpleng.github.io/Anticvirus)
+ลิงก์: [CCTV](https://phannakorn0257.github.io/CCTV) , [Antivirus]( https://phannakorn0257.github.io/Antivirus)
 
 
 ### 3. Let's Collab
