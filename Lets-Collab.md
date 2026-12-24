@@ -54,11 +54,11 @@ ssh <username>@<server-ip>
 ![](images/termiuss.png)
 
 
-## รายชื่อสมาชิกในกลุ่ม
+## สมาชิกในกลุ่ม
 
 | No | Fullname | Student ID | Github Page |
 |:--:| :---     | :-------:  | :---:        |
-| 1  | Phannakorn Daranoi | 6630250257 | [phannakorn](https://phannakorn0257.github.io) |
+| 1  | Phannakorn Daranoi | 6630250257 | [phannakorn](https://phannakorn0257.github.io/Lets-Collab) |
 | 2  | Pakawat Chavapattanagul | 6630250346 | [pakawat](https://rapbeerpakawat-max.github.io) |
-| 3  | Auparima Iithianuntakasem | 6630250541 | [auparima](https://midrakfanpleng.github.io) |
+| 3  | Auparima Iithianuntakasem | 6630250541 | [auparima](https://midrakfanpleng.github.io/Lets-Collab) |
 | 4  | Nichakorn Chaichalong | 6630250567 | [nichakorn](https://nichakornlee.github.io/Lets-Collab) | 
