@@ -31,27 +31,27 @@ ssh <username>@<server-ip>
 
 ## ผลการทดลอง
 ### การ Add User
-![](images/adduser1.png)
+![](images/Lets-Collab/adduser1.png)
 
-![](images/adduser2.png)
+![](images/Lets-Collab/adduser2.png)
 
 ### ผล run คำสั่ง `who` บน Server
-![](images/root.png)
+![](images/Lets-Collab/root.png)
 
 ### ผล run คำสั่ง `who` ฝั่ง User
 **1. nichakorn - PowerShell (Windows)**
-![](images/powershell.png)
+![](images/Lets-Collab/powershell.png)
 
 
 **2. pakawat - PuTTY (Windows)**   
-![](images/puttt.png)
+![](images/Lets-Collab/puttt.png)
 
 
 **3. auparima - git bash (Windows)**
-![](images/git.png)
+![](images/Lets-Collab/git.png)
 
 **4. phannakorn - Termius (Windows)**
-![](images/termiuss.png)
+![](images/Lets-Collab/termiuss.png)
 
 
 ## สมาชิกในกลุ่ม
