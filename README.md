@@ -24,6 +24,10 @@
 
 ลิงก์: [Integrity Checking](https://phannakorn0257.github.io/Integrity-Checking)
 
+### 5. Security Requirements
+*ศึกษาและกำหนดข้อกำหนดด้านความปลอดภัยของระบบ ครอบคลุมด้านความเป็นส่วนตัวและความปลอดภัยในการใช้งาน AI*
+
+ลิงก์:[MASVS-PRIVACY-1](https://phannakorn0257.github.io/MASVS-PRIVACY-1) , [AISVS-9.2.1]( https://phannakorn0257.github.io/AISVS-9.2.1)
 ---
 
 ## 👥 กลุ่ม
